@@ -14,7 +14,7 @@ random-policy baseline of **21.6**.
 | --- | --- |
 | `CartPole_Project.ipynb` | The executed notebook: all six stages, with the outputs the report quotes. |
 | `dqn_agent.py` | Standalone module with the replay buffer, the Q-network and the training-loop skeleton (Stage 2 deliverable, with the task sheet's `step` bug fixed). |
-| `report/CartPole_Report.pdf` | The written report (17 pages). |
+| `report/CartPole_Report.pdf` | The written report (16 pages). |
 | `report/CartPole_Report.docx` | Editable source of the same report. |
 | `figures/` | The seven figures the notebook produces. |
 | `cartpole_agent.gif` | A full 500-step episode recorded from the trained agent (seed 0). |
